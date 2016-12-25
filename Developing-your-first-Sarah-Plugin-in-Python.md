@@ -4,10 +4,10 @@ if you didn't clone sarah repo you need to check the [README file](https://githu
 ## Prepare for your plugin : 
 ### 1- The Idea : 
 first of all you need to have a good idea on what will your plugin do exactly and please focus on the idea because the users won't love or use your plugins if they don't enjoy it :) 
-### 2- creating files : 
+### 2- Creating files : 
 first navigate to the plugins folder using terminal or your file manager and create a new folder inside your plugins folder and name it with your plugin name .
 after creating the folder you will also need to create other two files : `.plugin` file and `.py` file and also prefered to have the same name of your plugin .
-### 3- writing the code : 
+### 3- Writing the code : 
 lets do an example of a plugin to print hello world sentence so first thing we need to write in `.plugin` file so open it with your favourite text editor and paste the below lines : 
 
 `[Plugin]`
@@ -22,7 +22,7 @@ lets do an example of a plugin to print hello world sentence so first thing we n
 
 
 change the values with your plugin's values but don't chane the Loader value you will need to write your plugin in python3 .
-now we need to write the python code for our plugin so open .py file with your editor and paste the below line : 
+now we need to write the python code for our plugin so open `.py` file with your editor and paste the below line : 
 
 `#!/usr/bin/env python`
 
